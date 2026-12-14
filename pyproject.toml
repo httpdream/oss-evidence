@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oss-evidence"
+version = "0.1.0"
+description = "Source-linked maintainer briefs from public GitHub data"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+readme = "README.md"
+dependencies = []
+
+[project.scripts]
+oss-evidence = "oss_evidence:main"
+
+[tool.setuptools]
+py-modules = ["oss_evidence"]
